@@ -103,11 +103,11 @@ export default {
             }
         },
         {
-            path: '/test',
-            name: 'testPage',
+            path: '/demo',
+            name: 'demoPage',
             component: () => import('@/views/test/index.vue'),
             meta: {
-                title: 'test模块',
+                title: 'demo模块',
                 isShow: true,
                 parentRouter: 'Layout'
             }
